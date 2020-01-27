@@ -1,0 +1,1 @@
+![System Architecture](https://drive.google.com/uc?id=1CQ5_2wirQepEusOS2U8oN5LhKRkq1zQS)
